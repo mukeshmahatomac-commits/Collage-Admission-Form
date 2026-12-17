@@ -1,0 +1,540 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NCIT | Admission Application</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="main-container">
+
+    <!-- LEFT COLLAGE PANEL -->
+
+    <aside class="hero-panel">
+
+        <div class="brand">
+            <div class="brand-logo">N</div>
+            <div>
+                <strong>NCIT</strong>
+                <small>NEPAL COLLEGE OF INFORMATION AND TECHNOLOGY</small>
+            </div>
+        </div>
+
+        <div class="hero-content">
+            <span class="eyebrow">ADMISSIONS OPEN · 2026/27</span>
+
+            <h1>
+                Shape<br>
+                Your <span>Future.</span>
+            </h1>
+
+            <p>
+                Learn. Innovate. Create.
+                Begin your journey towards excellence
+                with Nepal College of Information
+                and Technology.
+            </p>
+
+            <div class="hero-location">
+                <span>⌖</span>
+                BALKUMARI, LALITPUR, NEPAL
+            </div>
+        </div>
+
+        <div class="collage">
+
+            <div class="collage-card card-one">
+                <span class="card-symbol">✳</span>
+                <strong>THINK<br>BEYOND</strong>
+                <small>Ideas create possibilities.</small>
+            </div>
+
+            <div class="collage-card card-two">
+                <span class="card-number">01</span>
+                <strong>BUILD<br>YOUR DREAM</strong>
+                <small>Knowledge meets innovation.</small>
+            </div>
+
+            <div class="collage-card card-three">
+                <span class="card-symbol">✦</span>
+                <strong>CREATE<br>THE FUTURE</strong>
+            </div>
+
+            <div class="round-sticker">
+                NCIT<br>2026
+            </div>
+
+        </div>
+
+        <div class="hero-footer">
+            <span>EXCELLENCE IN EDUCATION</span>
+            <span>01 — 04</span>
+        </div>
+
+    </aside>
+
+
+    <!-- RIGHT APPLICATION PANEL -->
+
+    <main class="application-panel">
+
+        <header class="page-heading">
+
+            <div>
+                <span class="eyebrow gold-text">START YOUR JOURNEY</span>
+
+                <h2>Admission Application</h2>
+
+                <p>
+                    Complete the application form
+                    to begin your admission process.
+                </p>
+            </div>
+
+            <div class="session-badge">
+                ● 2026 / 2027
+            </div>
+
+        </header>
+
+
+        <!-- PROGRESS -->
+
+        <div class="progress-area">
+
+            <div class="progress-info">
+                <span id="stepText">STEP 1 OF 4</span>
+                <span id="percentage">25%</span>
+            </div>
+
+            <div class="progress-track">
+                <div id="progressBar"></div>
+            </div>
+
+        </div>
+
+
+        <form id="admissionForm" novalidate>
+
+            <!-- STEP 1 -->
+
+            <section class="form-step active">
+
+                <div class="section-heading">
+                    <span>01</span>
+                    <div>
+                        <h3>Personal Information</h3>
+                        <p>Basic information about the applicant.</p>
+                    </div>
+                </div>
+
+                <div class="form-grid">
+
+                    <label class="field">
+                        First Name *
+                        <input name="firstName" required placeholder="First name">
+                    </label>
+
+                    <label class="field">
+                        Middle Name
+                        <input name="middleName" placeholder="Middle name">
+                    </label>
+
+                    <label class="field">
+                        Last Name *
+                        <input name="lastName" required placeholder="Last name">
+                    </label>
+
+                    <label class="field">
+                        Date of Birth *
+                        <input type="date" name="dob" required>
+                    </label>
+
+                    <label class="field">
+                        Gender *
+                        <select name="gender" required>
+                            <option value="">Select gender</option>
+                            <option>Male</option>
+                            <option>Female</option>
+                            <option>Other</option>
+                            <option>Prefer not to say</option>
+                        </select>
+                    </label>
+
+                    <label class="field">
+                        Blood Group
+                        <select name="bloodGroup">
+                            <option value="">Select blood group</option>
+                            <option>A+</option>
+                            <option>A-</option>
+                            <option>B+</option>
+                            <option>B-</option>
+                            <option>AB+</option>
+                            <option>AB-</option>
+                            <option>O+</option>
+                            <option>O-</option>
+                        </select>
+                    </label>
+
+                    <label class="field">
+                        Nationality *
+                        <select name="nationality" required>
+                            <option value="Nepali">Nepali</option>
+                            <option>Indian</option>
+                            <option>Other</option>
+                        </select>
+                    </label>
+
+                    <label class="field">
+                        Email Address
+                        <input type="email" name="email" placeholder="example@gmail.com">
+                    </label>
+
+                    <label class="field">
+                        Mobile Number *
+                        <input type="tel" name="phone" required placeholder="98XXXXXXXX">
+                    </label>
+
+                    <label class="field">
+                        Previous School / College
+                        <input name="previousSchool" placeholder="Institution name">
+                    </label>
+
+                </div>
+
+                <div class="upload-area">
+                    <div>
+                        <strong>Applicant Photograph</strong>
+                        <small>Upload JPG or PNG (maximum 5 MB)</small>
+                    </div>
+
+                    <input type="file" id="photo" accept="image/*">
+                    <img id="photoPreview" alt="Photo preview">
+                </div>
+
+            </section>
+
+
+            <!-- STEP 2 -->
+
+            <section class="form-step">
+
+                <div class="section-heading">
+                    <span>02</span>
+                    <div>
+                        <h3>Academic Information</h3>
+                        <p>Choose your desired academic programme.</p>
+                    </div>
+                </div>
+
+                <div class="form-grid">
+
+                    <label class="field">
+                        Applying For *
+                        <select name="level" required>
+                            <option value="">Select level</option>
+                            <option>+2 / Higher Secondary</option>
+                            <option>Bachelor</option>
+                            <option>Master</option>
+                            <option>Diploma</option>
+                        </select>
+                    </label>
+
+                    <label class="field">
+                        Programme *
+                        <select name="programme" required>
+                            <option value="">Select programme</option>
+                            <option>BE Computer Engineering</option>
+                            <option>BE Civil Engineering</option>
+                            <option>BE Electronics, Communication and Information Engineering</option>
+                            <option>BSc Computer Science and Information Technology</option>
+                            <option>Bachelor of Information Technology</option>
+                            <option>Other</option>
+                        </select>
+                    </label>
+
+                    <label class="field">
+                        Previous Qualification *
+                        <select name="qualification" required>
+                            <option value="">Select qualification</option>
+                            <option>SEE</option>
+                            <option>+2 Science</option>
+                            <option>+2 Management</option>
+                            <option>A-Level</option>
+                            <option>Bachelor</option>
+                            <option>Other</option>
+                        </select>
+                    </label>
+
+                    <label class="field">
+                        Passed Year (BS)
+                        <input name="passedYear" placeholder="2082">
+                    </label>
+
+                    <label class="field">
+                        GPA / Percentage
+                        <input name="grade" placeholder="3.50 GPA / 80%">
+                    </label>
+
+                    <label class="field">
+                        Symbol Number
+                        <input name="symbolNumber" placeholder="Examination symbol number">
+                    </label>
+
+                    <label class="field">
+                        Academic Session *
+                        <select name="session" required>
+                            <option>2026 / 2027</option>
+                            <option>2027 / 2028</option>
+                        </select>
+                    </label>
+
+                    <label class="field">
+                        Preferred Shift
+                        <select name="shift">
+                            <option>Morning</option>
+                            <option>Day</option>
+                            <option>Evening</option>
+                        </select>
+                    </label>
+
+                </div>
+
+                <div class="information-note">
+                    ✦ Programme eligibility will be verified by the NCIT admissions office.
+                </div>
+
+            </section>
+
+
+            <!-- STEP 3 -->
+
+            <section class="form-step">
+
+                <div class="section-heading">
+                    <span>03</span>
+                    <div>
+                        <h3>Address & Family Details</h3>
+                        <p>Permanent address and guardian information.</p>
+                    </div>
+                </div>
+
+                <h4 class="subheading">Permanent Address</h4>
+
+                <div class="form-grid">
+
+                    <label class="field">
+                        Province *
+                        <select id="province" name="province" required>
+                            <option value="">Loading provinces...</option>
+                        </select>
+                    </label>
+
+                    <label class="field">
+                        District *
+                        <select id="district" name="district" required disabled>
+                            <option value="">Select province first</option>
+                        </select>
+                    </label>
+
+                    <label class="field">
+                        Municipality *
+                        <select id="municipality" name="municipality" required disabled>
+                            <option value="">Select district first</option>
+                        </select>
+                    </label>
+
+                    <label class="field">
+                        Ward Number *
+                        <input name="ward" required placeholder="Ward number">
+                    </label>
+
+                    <label class="field full">
+                        Street / Tole / Village
+                        <input name="street" placeholder="House number, street or tole">
+                    </label>
+
+                </div>
+
+                <div class="checkbox-row">
+                    <input type="checkbox" id="sameAddress">
+                    <label for="sameAddress">
+                        Temporary address is the same as permanent address.
+                    </label>
+                </div>
+
+                <label class="field">
+                    Temporary Address
+                    <textarea name="temporaryAddress" rows="2" placeholder="Enter temporary address"></textarea>
+                </label>
+
+                <h4 class="subheading">Parent / Guardian Information</h4>
+
+                <div class="form-grid">
+
+                    <label class="field">
+                        Father's Name
+                        <input name="fatherName" placeholder="Father's full name">
+                    </label>
+
+                    <label class="field">
+                        Mother's Name
+                        <input name="motherName" placeholder="Mother's full name">
+                    </label>
+
+                    <label class="field">
+                        Guardian's Name *
+                        <input name="guardianName" required placeholder="Guardian's full name">
+                    </label>
+
+                    <label class="field">
+                        Relationship *
+                        <select name="relationship" required>
+                            <option value="">Select relationship</option>
+                            <option>Father</option>
+                            <option>Mother</option>
+                            <option>Brother</option>
+                            <option>Sister</option>
+                            <option>Uncle</option>
+                            <option>Aunt</option>
+                            <option>Other</option>
+                        </select>
+                    </label>
+
+                    <label class="field">
+                        Guardian Phone *
+                        <input name="guardianPhone" required type="tel" placeholder="98XXXXXXXX">
+                    </label>
+
+                    <label class="field">
+                        Guardian Email
+                        <input name="guardianEmail" type="email" placeholder="guardian@gmail.com">
+                    </label>
+
+                    <label class="field">
+                        Occupation
+                        <input name="occupation" placeholder="Occupation">
+                    </label>
+
+                </div>
+
+            </section>
+
+
+            <!-- STEP 4 -->
+
+            <section class="form-step">
+
+                <div class="section-heading">
+                    <span>04</span>
+                    <div>
+                        <h3>Documents & Confirmation</h3>
+                        <p>Attach the necessary academic documents.</p>
+                    </div>
+                </div>
+
+                <div class="document-grid">
+
+                    <label class="document-card">
+                        <span>▤</span>
+                        <strong>Academic Transcript</strong>
+                        <small>PDF or image</small>
+                        <input type="file" name="transcript" accept=".pdf,image/*">
+                    </label>
+
+                    <label class="document-card">
+                        <span>▧</span>
+                        <strong>Character Certificate</strong>
+                        <small>PDF or image</small>
+                        <input type="file" name="characterCertificate" accept=".pdf,image/*">
+                    </label>
+
+                    <label class="document-card">
+                        <span>▣</span>
+                        <strong>Citizenship / ID</strong>
+                        <small>PDF or image</small>
+                        <input type="file" name="identity" accept=".pdf,image/*">
+                    </label>
+
+                    <label class="document-card">
+                        <span>▧</span>
+                        <strong>Other Documents</strong>
+                        <small>Optional</small>
+                        <input type="file" name="otherDocuments" accept=".pdf,image/*">
+                    </label>
+
+                </div>
+
+                <div class="confirmation-card">
+                    <strong>Before submitting</strong>
+                    <p>
+                        Please ensure that all information is accurate.
+                        The admissions department may contact you
+                        for verification.
+                    </p>
+                </div>
+
+                <label class="declaration">
+                    <input type="checkbox" name="declaration" required>
+                    <span>
+                        I declare that the information provided is true
+                        and correct to the best of my knowledge. *
+                    </span>
+                </label>
+
+            </section>
+
+
+            <!-- FORM BUTTONS -->
+
+            <div class="error-message" id="errorMessage"></div>
+
+            <div class="button-area">
+
+                <button type="button" id="backBtn" class="back-button">
+                    ← Back
+                </button>
+
+                <button type="button" id="nextBtn" class="next-button">
+                    Continue →
+                </button>
+
+                <button type="submit" id="submitBtn" class="next-button" hidden>
+                    Submit Application ↗
+                </button>
+
+            </div>
+
+        </form>
+
+        <footer class="footer">
+            <span>NEPAL COLLEGE OF INFORMATION AND TECHNOLOGY</span>
+            <span>BALKUMARI, LALITPUR</span>
+        </footer>
+
+    </main>
+
+</div>
+
+<div class="success-modal" id="successModal">
+    <div class="success-box">
+        <div class="success-icon">✓</div>
+        <h2>Application Ready!</h2>
+        <p>Your form passed the front-end validation.</p>
+        <small>This demo does not yet send or save applications. A PHP backend is required for real submissions.</small>
+        <button type="button" id="closeModal">Close</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
